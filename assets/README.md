@@ -1,0 +1,1 @@
+# Pasta de assets (imagens, logos, prints).
